@@ -5,16 +5,14 @@
 
 ## Состав
 
-**Team Lead** — [@dz-red](https://github.com/dz-red) · [@dz_red0](https://t.me/dz_red0)
+**Team Lead** — [Гитхаб](https://github.com/dz-red) · [Телеграм](https://t.me/dz_red0)
 Системы, инфраструктура, общее направление. Отвечает за то, чтобы у нас всё работало,
 а не просто «идея была классная».
 
-**Дизайнер** — [@dranekw](https://t.me/dranekw)
+**Дизайнер** — [Телеграм](https://t.me/dranekw)
 Визуал, интерфейсы, макеты. Делает так, чтобы проекты выглядели по-человечески.
 
-**Full-stack Developer** — [@Simfort](https://github.com/Simfort) · [@simfart](https://t.me/simfart)
-Веб, фронт и бэк. Next, TypeScript, Node. Сайты, сервисы и всё, что крутится
-в браузере и на сервере.
+**** [Гитхаб](https://github.com/FLipperdvlp) · [Телеграм](@Ugiqatemu
 
 **Python Developer** — [@Amaster2102](https://github.com/Amaster2102) · [@vvelzy](https://t.me/vvelzy)
 Боты, автоматизация, бэкенд. Aiogram, FastAPI, SQLite. Делает штуки, которые живут
@@ -23,10 +21,10 @@
 **Infrastructure / High-load** — [@destrivate](https://github.com/destrivate) · [@Malinkawwww](https://t.me/Malinkawwww)
 Серверная архитектура, API, масштабирование. Строит системы, которые не падают под нагрузкой.
 
-**Luau Scripter** — [@PseudoKyle](https://t.me/PseudoKyle)
+**Luau Scripter** — [Телеграм](https://t.me/PseudoKyle)
 Игровая разработка, Roblox, скрипты. Отвечает за геймдев-направление.
 
-**DevOps и публичная деятельность** — [@danielStrawb](https://github.com/danielStrawb)
+**DevOps и публичная деятельность** — [Гитхаб](https://github.com/danielStrawb)
 Автоматизация на Bash и Python, тексты и статьи.
 
 ## Направления

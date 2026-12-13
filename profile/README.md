@@ -10,20 +10,18 @@
 </div>
 
 ## DZ-RED projects:
-- [Wind-Lang](https://github.com/dz-red/Wind-Lang) — A statically typed programming language written in C, with a custom compiler targeting C, semantic analysis, garbage collector (WGC), C FFI (WindBind), JSON and HTTP support, Hosted and Freestanding modes. Available on Linux, Windows and macOS.
-
 <a href="https://github.com/dz-red/Wind-Lang"><img src="https://img.shields.io/badge/WIND-V3-F5121B?style=for-the-badge&labelColor=161616" alt="Wind V3" /></a>
 [![Release](https://img.shields.io/github/v/release/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525)](https://github.com/dz-red/Wind-Lang/releases)
 [![Stars](https://img.shields.io/github/stars/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525)](https://github.com/dz-red/Wind-Lang/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/dz-red/Wind-Lang?style=flat-square&color=F5121B&labelColor=252525)](https://github.com/dz-red/Wind-Lang/commits/)
-
-- [Olira](https://github.com/dz-red/Olira) — A 32‑bit x86 kernel from scratch in C and assembler: multiboot, VGA driver, PS/2 keyboard, TTY, and a custom shell.
+- [Wind-Lang](https://github.com/dz-red/Wind-Lang) — A statically typed programming language written in C, with a custom compiler targeting C, semantic analysis, garbage collector (WGC), C FFI (WindBind), JSON and HTTP support, Hosted and Freestanding modes. Available on Linux, Windows and macOS.
 
 ![Status](https://img.shields.io/badge/STATUS-On_hold-555555?style=flat-square&labelColor=252525)
 ![Architecture](https://img.shields.io/badge/ARCH-x86__32-F5121B?style=flat-square&labelColor=252525)
 ![Language](https://img.shields.io/badge/C_%2F_Assembly-252525?style=flat-square&logo=c&logoColor=F5121B)
+- [Olira](https://github.com/dz-red/Olira) — A 32‑bit x86 kernel from scratch in C and assembler: multiboot, VGA driver, PS/2 keyboard, TTY, and a custom shell.
 
-## Toolchain
+## Toolchain:
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,py,bash,linux,git,github,vscode&theme=dark&perline=7" alt="C, Python, Bash, Linux, Git, GitHub, VS Code" />
 </div>
@@ -34,6 +32,12 @@
 | Compilation | GCC, Clang, Make, ELF, C ABI |
 | Environment | Linux, CachyOS, Git |
 | Engineering | Semantic analysis, garbage collection, native interoperability, runtime diagnostics |
+
+## Members:
+Daniil [@dz-red](https://github.com/dz-red) — CEO of DZ-RED
+knopa san [@knopa-san](https://github.com/knopa-san) — co-CEO of DZ-RED
+destrivate [@destrivate](https://github.com/destrivate) —
+
 
 ## Links
 Telegram — [@dz_team_it](https://t.me/dz_team_it)

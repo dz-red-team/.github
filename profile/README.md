@@ -35,7 +35,9 @@
 
 ## Members:
 Daniil [@dz-red](https://github.com/dz-red) — CEO of DZ-RED
+
 knopa san [@knopa-san](https://github.com/knopa-san) — co-CEO of DZ-RED
+
 destrivate [@destrivate](https://github.com/destrivate) —
 
 
